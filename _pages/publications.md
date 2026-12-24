@@ -61,6 +61,13 @@ See [Research]({{ "/research/" | relative_url }}) for how these fit into the bro
 
 # Manuscripts in Preparation
 
+* <span style="text-align: justify"><span style ="color:red">Bhadury, S.</span>, Schwob, M., Datta, J., Rao, A. <span style ="color:blue">ReCoDe: Reference-Calibrated Cell-Type Compositions from Deconvolved Spatial Transcriptomics</span>. Deconvolutions against different single-cell reference atlases are treated as replicate measurements of one latent composition, so the disagreement between atlases is carried into every estimate.</span>
+
+  <figure class="align-center" style="max-width: 760px; margin: 0.75rem auto 1.25rem;">
+    <img src="{{ '/images/research/recode-pipeline.gif' | relative_url }}" alt="Animated walkthrough of the ReCoDe pipeline: a colorectal cancer Visium section, deconvolution of one spot against a Korean and a Belgian single-cell atlas, the disagreement between the two atlases across all spots, the calibrated measurement-error law, the model with one latent composition and two noisy readings, the simulation comparison with published methods, the cell types associated with CMS4, and the co-occurrence networks overall and within four pathologist regions" loading="lazy">
+    <figcaption>ReCoDe pipeline and results: deconvolutions of fourteen colorectal cancer Visium sections against two reference atlases are treated as replicate measurements of one latent cell-type composition. The disagreement between atlases gives the measurement error, which is carried into the CMS4 associations and into co-occurrence networks for tumor, tumor with stroma, stroma and normal mucosa.</figcaption>
+  </figure>
+
 * <span style="text-align: justify"><span style ="color:red">Bhadury, S.</span>, Schwob, M., Datta, J. <span style ="color:blue">Spatial Active-Set Ray Regression for Compositional Data: Methodology, Validation, and Applications in Spatial Transcriptomics and Community Ecology</span></span>
 * <span style="text-align: justify"><span style ="color:red">Bhadury, S.</span>, Frankel, T., Rao, A. <span style ="color:blue">Resolving Compositional Confounding in Spatial Proximity Analysis through Mediation in Tumor Microenvironments</span></span>
 * <span style="text-align: justify"><span style ="color:red">Bhadury, S.</span>, Frankel, T., Rao, A. <span style ="color:blue">Causal Mediation Decomposes Pancreatic Cancer Spatial Diversity into Compositional and Organizational Pathways</span></span>
