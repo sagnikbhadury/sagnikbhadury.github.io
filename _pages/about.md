@@ -16,8 +16,7 @@ redirect_from:
     <h1>Bayesian methods for complex biomedical data and <em>clinical trials</em>.</h1>
     <p class="home-hero__lead">I develop Bayesian statistical methods, machine-learning models, and bioinformatic pipelines for clinical trials, biomedical phenotyping, molecular cohorts, and high-dimensional spatial data.</p>
     <div class="home-actions">
-      <a class="button button--primary" href="https://sagnikbhadury.shinyapps.io/spatial-methods-workbench/">Launch the Workbench <span aria-hidden="true">↗</span></a>
-      <a class="button button--quiet" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a>
+      <a class="button button--primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a>
       <a class="button button--quiet" href="{{ '/publications/' | relative_url }}">View publications</a>
     </div>
     <ul class="home-meta" aria-label="Current role and location">
@@ -47,35 +46,6 @@ redirect_from:
     <p>My current work covers ARDS, pneumonia, and sepsis phenotyping, molecular cohort studies, and Bayesian early-phase trial design. These problems draw on my earlier work in Bayesian variable selection, graphical models, and spatial methods for high-dimensional biomedical data.</p>
     <p>Previously, I was a Postdoctoral Research Fellow at the University of Michigan, where I worked with <a href="https://sibl.lab.medicine.umich.edu/">Arvind Rao, PhD</a>. I earned my PhD in Biostatistics from the University of Louisville in 2022 under Jeremy Gaskins, PhD, and the late Riten Mitra, PhD.</p>
   </div>
-</section>
-
-<section class="workbench-spotlight" aria-labelledby="workbench-spotlight-title">
-  <div class="workbench-spotlight__lead">
-    <p class="section-kicker">Flagship research software · Open source · DOI archived</p>
-    <h2 id="workbench-spotlight-title">The Spatial Methods Workbench turns an uploaded dataset into a reproducible, citation-ready analysis.</h2>
-    <p>The Workbench collects the methods from this research program in one guided analysis platform. Twelve executable paths cover 2D and 3D cell-interaction networks, spatial machine learning, high-dimensional image regression, prediction, mediation, and tumor shape. The current release, v0.4.0, runs the ISPat 2D, ISPat 3D, and GP–GHS paths through the CRAN package ISPAT3D 0.3.1 and GPGHS 1.0.1, and it is archived on Zenodo with a citable DOI. Each path checks the uploaded data for compatibility before it runs and exports a complete provenance bundle (results, settings, software objects, figure, and citations). A twenty-minute narrated tutorial walks through the full workflow.</p>
-    <div class="home-actions">
-      <a class="button button--light" href="https://sagnikbhadury.shinyapps.io/spatial-methods-workbench/">Launch application <span aria-hidden="true">↗</span></a>
-      <a class="button button--outline-light" href="{{ '/spatial-methods-workbench/' | relative_url }}">Explore all pipelines <span aria-hidden="true">→</span></a>
-      <a class="button button--outline-light" href="https://www.youtube.com/watch?v=Ft9groM2ilI">Watch the tutorial <span aria-hidden="true">▶</span></a>
-      <a class="button button--outline-light" href="https://doi.org/10.5281/zenodo.23627817">Cite the software</a>
-      <a class="button button--outline-light" href="https://github.com/sagnikbhadury/SpatialMethodsWorkbench">Source ↗</a>
-    </div>
-  </div>
-  <div class="workbench-spotlight__map" aria-label="Workbench pipeline overview">
-    <div><span>01</span><strong>Upload and map</strong><small>Coordinates, regions, identifiers, outcomes, and features</small></div>
-    <div><span>02</span><strong>Compatibility check</strong><small>Only the pipelines that fit the data become available</small></div>
-    <div><span>03</span><strong>Run the analysis</strong><small>From exploratory summaries to the Bayesian ISPAT3D and GPGHS engines</small></div>
-    <div><span>04</span><strong>Export provenance</strong><small>Results, settings, software objects, figures, and citations</small></div>
-  </div>
-</section>
-
-<section class="home-intro" aria-labelledby="workbench-funding-title">
-  <div>
-    <p class="section-kicker">Funding acknowledgement</p>
-    <h2 id="workbench-funding-title">Support for the Spatial Methods Workbench.</h2>
-  </div>
-  <p>Research reported in this software was supported by the National Cancer Institute of the National Institutes of Health under Award Number <strong>R37CA214955-01A1</strong>. The content is solely the responsibility of the author and does not necessarily represent the official views of the National Institutes of Health.</p>
 </section>
 
 <section class="home-section" aria-labelledby="themes-title">
@@ -143,9 +113,25 @@ redirect_from:
   <div class="section-heading">
     <div>
       <p class="section-kicker">Selected work</p>
-      <h2 id="featured-title">From statistical idea to research tool</h2>
+      <h2 id="featured-title">Current work, published methods, and manuscripts</h2>
     </div>
     <a class="text-link" href="{{ '/datasets/' | relative_url }}">Browse data &amp; projects <span aria-hidden="true">→</span></a>
+  </div>
+
+  <div class="featured-list featured-list--two featured-list--lead">
+    <article>
+      <p class="card-label">Current work · Penn Medicine</p>
+      <h3>Critical-care phenotyping</h3>
+      <p>I work on phenotyping of ARDS, pneumonia, and sepsis in molecular cohort studies. The analyses integrate CyTOF, proteomic, transcriptomic, and cfDNA methylomic data measured on the same patients.</p>
+      <a class="text-link" href="{{ '/research/#8-clinical-trials--longitudinal-biomedical-data' | relative_url }}">Read the research theme <span aria-hidden="true">→</span></a>
+    </article>
+    <article>
+      <p class="card-label">Current work · Penn Medicine</p>
+      <h3>Bayesian trial design</h3>
+      <p>With Michael Harhay, PhD, and the Center for Clinical Trials Innovation, I work on Bayesian early-phase trial design. The longitudinal models include joint models that link biomarker trajectories to time-to-event outcomes and competing-risks models for missingness due to death or dropout.</p>
+      <a class="text-link" href="{{ '/research/#8-clinical-trials--longitudinal-biomedical-data' | relative_url }}">Read the research theme <span aria-hidden="true">→</span></a>
+      <a class="text-link" href="https://dbei.med.upenn.edu/center-of-excellence/center-for-clinical-trials-innovation-ccti/">Center for Clinical Trials Innovation <span aria-hidden="true">↗</span></a>
+    </article>
   </div>
 
   <div class="featured-grid">
@@ -154,9 +140,9 @@ redirect_from:
         <img src="{{ '/images/research/ispat-schematic.svg' | relative_url }}" alt="Diagram of the ISPat spatial graphical model">
       </div>
       <div class="featured-card__body">
-        <p class="card-label">Published · Scientific Reports · Workbench path</p>
+        <p class="card-label">Published · Scientific Reports</p>
         <h3>ISPat</h3>
-        <p>ISPat (Informed Spatially Aware Patterns) is a Bayesian spatial graphical model for multiplexed immunofluorescence images. It recovers the cell-cell interaction network shared across tumor-density areas and the part specific to each area, and it admits prior biological knowledge about which interactions to expect. In pancreatic tissue the model separates PDAC from IPMN by interactions that differ only in the intermediate-density areas. The 2D fit runs through the CRAN package ISPAT3D and is one of the Spatial Methods Workbench paths.</p>
+        <p>ISPat (Informed Spatially Aware Patterns) is a Bayesian spatial graphical model for multiplexed immunofluorescence images. It recovers the cell-cell interaction network shared across tumor-density areas and the part specific to each area, and it admits prior biological knowledge about which interactions to expect. In pancreatic tissue the model separates PDAC from IPMN by interactions that differ only in the intermediate-density areas. The 2D fit runs through the CRAN package ISPAT3D.</p>
         <div class="card-links">
           <a href="https://www.nature.com/articles/s41598-026-35341-8">Read paper ↗</a>
           <a href="https://github.com/sagnikbhadury/ISPAT">View code ↗</a>
@@ -169,19 +155,66 @@ redirect_from:
       <article>
         <p class="card-label">Published · Scientific Reports · R package on CRAN</p>
         <h3>ISPat 3D</h3>
-        <p>ISPat 3D extends ISPat to registered three-dimensional tissue volumes. It estimates how conditional cell population associations change along the tumor density trajectory, with volumetric neighborhoods in place of single-plane ones. The method is implemented in the R package ISPAT3D (v0.3.1 on CRAN), which also powers the ISPat 2D and 3D paths of the Spatial Methods Workbench.</p>
+        <p>ISPat 3D extends ISPat to registered three-dimensional tissue volumes. It estimates how conditional cell population associations change along the tumor density trajectory, with volumetric neighborhoods in place of single-plane ones. The method is implemented in the R package ISPAT3D (v0.3.1 on CRAN).</p>
         <a class="text-link" href="https://www.nature.com/articles/s41598-026-73151-0">Read article <span aria-hidden="true">↗</span></a>
         <a class="text-link" href="https://cran.r-project.org/web/packages/ISPAT3D/">ISPAT3D on CRAN <span aria-hidden="true">↗</span></a>
         <a class="text-link" href="https://github.com/sagnikbhadury/ISPAT-3D">View code <span aria-hidden="true">↗</span></a>
       </article>
       <article>
-        <p class="card-label">Open-source methods · R, C++ and Python</p>
-        <h3>Ten research repositories</h3>
-        <p>Each published method has a public implementation. The repositories cover spatial interaction networks in 2D and 3D tissue images (ISPAT, ISPAT-3D, GP-GHS), adaptive borrowing across misaligned outcomes in meshed Gaussian process models (meshedghs), patient-level analysis of multiplex imaging (spatialMIFtools), graph-on-vector regression of molecular activity on histology graphs (GOV), causal mediation, functional depth, and tumor shape analysis. The Spatial Methods Workbench wraps the spatial paths in one guided interface.</p>
-        <a class="text-link" href="https://github.com/sagnikbhadury">Explore GitHub <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="https://github.com/sagnikbhadury/SpatialMethodsWorkbench">Workbench source <span aria-hidden="true">↗</span></a>
+        <p class="card-label">Accepted · npj Artificial Intelligence</p>
+        <h3>Graph-on-vector regression</h3>
+        <p>Graph-on-vector regression relates pathway, kinase and transcription-factor activities to participant-specific histomorphological phenotype graphs in TCGA lung adenocarcinoma, with node-level Bayesian variable selection.</p>
+        <a class="text-link" href="{{ '/publications/' | relative_url }}">See publications <span aria-hidden="true">→</span></a>
       </article>
     </div>
+  </div>
+
+  <div class="featured-list featured-list--three">
+    <article>
+      <p class="card-label">Manuscript · Multiplexed imaging</p>
+      <h3>TERRAIN</h3>
+      <p>TERRAIN is a two-stage Bayesian model that separates how a cell population responds to tumor density from how steeply the tumor density varies within a tissue core, and compares the response between groups of patients.</p>
+      <a class="text-link" href="{{ '/publications/' | relative_url }}">See publications <span aria-hidden="true">→</span></a>
+    </article>
+    <article>
+      <p class="card-label">Manuscript · Multiplexed imaging</p>
+      <h3>ABODE</h3>
+      <p>ABODE is a Bayesian decomposition that splits the difference between two patient groups in the spatial arrangement of two cell types into an organization difference, at equal cell abundance, and an abundance-related difference.</p>
+      <a class="text-link" href="{{ '/publications/' | relative_url }}">See publications <span aria-hidden="true">→</span></a>
+      <a class="text-link" href="https://github.com/sagnikbhadury/abode">View code <span aria-hidden="true">↗</span></a>
+    </article>
+    <article>
+      <p class="card-label">Manuscript · Spatial transcriptomics</p>
+      <h3>ReCoDe</h3>
+      <p>ReCoDe treats deconvolutions against different single-cell reference atlases as replicate measurements of one latent composition, so the disagreement between atlases is carried into every estimate.</p>
+      <a class="text-link" href="{{ '/publications/' | relative_url }}">See publications <span aria-hidden="true">→</span></a>
+    </article>
+  </div>
+</section>
+
+<section class="home-section home-featured" aria-labelledby="software-title">
+  <div class="section-heading">
+    <div>
+      <p class="section-kicker">Software</p>
+      <h2 id="software-title">Open-source implementations</h2>
+    </div>
+    <a class="text-link" href="https://github.com/sagnikbhadury">Explore GitHub <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <div class="featured-list featured-list--two">
+    <article>
+      <p class="card-label">Open-source methods · R, C++ and Python</p>
+      <h3>Ten research repositories</h3>
+      <p>Each published method has a public implementation. The repositories cover spatial interaction networks in 2D and 3D tissue images (ISPAT, ISPAT-3D, GP-GHS), adaptive borrowing across misaligned outcomes in meshed Gaussian process models (meshedghs), patient-level analysis of multiplex imaging (spatialMIFtools), graph-on-vector regression of molecular activity on histology graphs (GOV), causal mediation, functional depth, and tumor shape analysis.</p>
+      <a class="text-link" href="https://github.com/sagnikbhadury">Explore GitHub <span aria-hidden="true">↗</span></a>
+    </article>
+    <article>
+      <p class="card-label">Research software · v0.4.0 · DOI archived</p>
+      <h3>Spatial Methods Workbench</h3>
+      <p>The Workbench collects the spatial methods from this research program in one guided analysis platform with twelve executable paths. The ISPat 2D, ISPat 3D, and GP–GHS paths run through the CRAN package ISPAT3D 0.3.1 and GPGHS 1.0.1.</p>
+      <a class="text-link" href="{{ '/spatial-methods-workbench/' | relative_url }}">Learn more <span aria-hidden="true">→</span></a>
+      <a class="text-link" href="https://sagnikbhadury.shinyapps.io/spatial-methods-workbench/">Launch application <span aria-hidden="true">↗</span></a>
+    </article>
   </div>
 </section>
 

@@ -3,14 +3,14 @@ main:
   - title: "Research"
     url: /research/
 
-  - title: "Workbench"
-    url: /spatial-methods-workbench/
-
   - title: "Publications"
     url: /publications/
 
   - title: "Projects"
     url: /datasets/
+
+  - title: "Workbench"
+    url: /spatial-methods-workbench/
 
   - title: "Work with me"
     url: /work-with-me/
