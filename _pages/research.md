@@ -47,7 +47,7 @@ description: "Research in Bayesian graphical models, spatial statistics, Gaussia
   <span>multivariate Gaussian processes</span><span>coregionalization</span><span>misaligned outcomes</span><span>meshed GPs</span><span>point processes</span>
 </div>
 
-* <span style="color:red">Bhadury, S.</span> <span style="color:blue">Design-Adaptive Borrowing Across Misaligned Outcomes in Bayesian Coregionalization Models</span>. [Code](https://github.com/sagnikbhadury/meshedghs)
+* <span style="color:red">Bhadury, S.</span> <span style="color:blue">Which Outcomes Should Borrow? A Design-Based Grouped Horseshoe for Misaligned Multivariate Spatial Data</span>. [Code](https://github.com/sagnikbhadury/meshedghs)
 * Bayesian inference for point patterns in space (presented at JSM 2024 and IISA 2024).
 
 ## 4. Spatial Transcriptomics & Compositional Data
