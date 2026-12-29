@@ -71,7 +71,7 @@ description: "Research in Bayesian graphical models, spatial statistics, Gaussia
 
 * Tsang, A., Krishnan, S., Kulkarni, R., <span style="color:red">Bhadury, S.</span>, Rao, A., et al. <span style="color:blue">[Encoding functional edges in graphs to model spatially varying relationships in the tumor microenvironment](https://doi.org/10.1038/s44387-026-00075-5)</span>, **npj Artificial Intelligence**
 * <span style="color:red">Bhadury, S.</span>, Tsang, A., Ray, D., Lagisetty, K., Kundu, S., Rao, A. <span style="color:blue">Graph-on-Vector Association Modeling of Histopathological and Transcriptomic Features in Lung Adenocarcinoma</span>, **npj Artificial Intelligence** (accepted)
-* <span style="color:red">Bhadury, S.</span>, Kulkarni, R., Rao, A. <span style="color:blue">Quantifying Biological Signal in Pathology Foundation Models through Bayesian Mutual Information Estimation</span> (in preparation)
+* <span style="color:red">Bhadury, S.</span>, Kulkarni, R., Rao, A. <span style="color:blue">[Measuring Molecular Recoverability in Pathology Foundation Models](https://arxiv.org/abs/2612.43722)</span> (under review). [Code](https://github.com/sagnikbhadury/PathMI)
 * <span style="color:red">Bhadury, S.</span>, Mohammed, S., Kurtek, S., Rao, A. <span style="color:blue">RISM: Radiomic Feature Integration with Spike-and-Slab for Multimodal Survival Analysis</span> (in preparation)
 
 ## 6. Causal Inference & Functional Data Analysis
